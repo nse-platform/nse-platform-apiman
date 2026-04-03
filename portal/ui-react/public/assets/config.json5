@@ -1,0 +1,38 @@
+{
+  // 对齐 portal/ui 的默认配置结构，便于逐步迁移服务层
+  "language": "en",
+  "supportedLanguages": ["de", "en"],
+  "theme": "custom",
+  "hero": {
+    "title": "Developer Portal",
+    "subtitle": "Build, test and subscribe to APIs",
+    "large": true
+  },
+  "navigation": {
+    "showHomeLink": true,
+    "links": [],
+    "separator": ""
+  },
+  "footer": {
+    "links": [
+      {
+        "name": "Apiman",
+        "link": "https://www.apiman.io/",
+        "openInNewTab": true
+      }
+    ],
+    "separator": "•"
+  },
+  "endpoint": "http://localhost:8080/apiman",
+  "backendRoles": ["view-profile", "devportaluser"],
+  "auth": {
+    "url": "http://localhost:8080/auth",
+    "realm": "apiman",
+    "clientId": "devportal"
+  },
+  "terms": {
+    "enabled": true,
+    "termsLink": "https://www.apache.org/licenses/LICENSE-2.0",
+    "privacyLink": "https://www.apache.org/licenses/LICENSE-2.0"
+  }
+}
