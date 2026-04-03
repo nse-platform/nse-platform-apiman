@@ -12,6 +12,7 @@
 
   <modules>
     <module>ui</module>
+    <module>ui-react</module>
     <module>war</module>
   </modules>
 </project>
